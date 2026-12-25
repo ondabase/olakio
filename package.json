@@ -1,0 +1,20 @@
+{
+  "name": "olakio",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "license": "MIT",
+  "scripts": {
+    "lint": "pnpm lint:root && pnpm -r lint",
+    "lint:root": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix && pnpm -r lint:fix",
+    "typecheck": "pnpm typecheck:root && pnpm -r typecheck",
+    "typecheck:root": "tsc -p tsconfig.json",
+    "check": "pnpm typecheck && pnpm lint"
+  },
+  "devDependencies": {
+    "@olakio/eslint": "workspace:*",
+    "eslint": "^10.17.0",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,11 @@
+peerDependencyRules:
+  allowedVersions:
+    eslint-plugin-react-native>eslint: "10"
+
+packages:
+  - apps/*
+  - packages/*
+  - tooling/*
+
+catalog:
+  typescript: ~6.0.3

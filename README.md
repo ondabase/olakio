@@ -1,1 +1,5 @@
 # olakio
+
+## License
+
+[MIT](./LICENSE)
