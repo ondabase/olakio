@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <div>
+    <div className="p-4">
       <main>Welcome to olakio!</main>
     </div>
   )
