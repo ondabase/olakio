@@ -2,6 +2,8 @@ peerDependencyRules:
   allowedVersions:
     eslint-plugin-react-native>eslint: "10"
 
+engineStrict: true
+
 packages:
   - apps/*
   - packages/*

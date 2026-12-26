@@ -1,5 +1,67 @@
 import antfu from "@antfu/eslint-config"
 
+/** @type {import("@antfu/eslint-config").Rules} */
+const sharedRules = {
+  "antfu/if-newline": "off",
+  "antfu/reasonable-newline": "off",
+  "curly": ["error", "all"],
+  "eqeqeq": ["error", "always"],
+  "no-duplicate-imports": [
+    "error",
+    {
+      allowSeparateTypeImports: true,
+    },
+  ],
+  "no-empty": "error",
+  "no-empty-function": "error",
+  "no-unreachable": "error",
+  "no-var": "error",
+  "node/no-process-env": "error",
+  "node/no-process-exit": "error",
+  "node/prefer-global/process": "off",
+  "perfectionist/sort-imports": "off",
+  "prefer-const": "error",
+  "style/arrow-parens": "off",
+  "style/max-len": [
+    "error",
+    {
+      code: 88,
+    },
+  ],
+  "style/multiline-ternary": "off",
+  "style/no-extra-semi": "error",
+  "style/operator-linebreak": ["error", "after"],
+  "style/quotes": "error",
+  "ts/consistent-type-definitions": ["error", "type"],
+  "ts/no-empty-function": "error",
+  "ts/no-explicit-any": "error",
+  "ts/no-unused-expressions": "off",
+  "ts/no-unused-vars": [
+    "error",
+    {
+      args: "all",
+      vars: "all",
+      caughtErrors: "all",
+      argsIgnorePattern: "^$",
+      varsIgnorePattern: "^$",
+      caughtErrorsIgnorePattern: "^$",
+    },
+  ],
+  "unicorn/filename-case": [
+    "error",
+    {
+      case: "kebabCase",
+      ignore: [
+        "README.md",
+        "LICENSE",
+        "AGENTS.md",
+        "CLAUDE.md",
+      ],
+    },
+  ],
+  "unused-imports/no-unused-imports": "error",
+}
+
 /**
  * antfu options (merged over the defaults)
  * @param {Parameters<typeof antfu>[0]} options
@@ -30,10 +92,7 @@ function defineConfig(options = {}, ...userConfigs) {
     },
     {
       files: ["**/*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}"],
-      rules: {
-        "antfu/reasonable-newline": "off",
-        "style/multiline-ternary": "off",
-      },
+      rules: sharedRules,
     },
     {
       files: ["**/package.json"],

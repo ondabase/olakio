@@ -4,6 +4,9 @@
   "private": true,
   "packageManager": "pnpm@12.23.0",
   "license": "MIT",
+  "engines": {
+    "node": "^26.0.0"
+  },
   "scripts": {
     "lint": "pnpm lint:root && pnpm -r lint",
     "lint:root": "eslint . --max-warnings=0",
